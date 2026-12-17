@@ -1,72 +1,99 @@
-Hizmet Şartları ve Kullanıcı Sözleşmesi (Terms of Service)
-Son Güncelleme: 15.06.2025
+# Finboss Terms of Use
 
-1. Kabul Şartları
-FinBoss uygulamasını ("Hizmet") kullanarak bu şartları kabul etmiş olursunuz.
+**Last updated: December 17, 2026**
 
-2. Hizmet Tanımı
-FinBoss, kişisel gelir ve gider takibi yapmanızı sağlayan bir finansal yönetim uygulamasıdır. Tüm veriler cihazınızda yerel olarak saklanır.
+*Türkçesi aşağıdadır.*
 
-3. Kullanım Koşulları
-Uygulamayı yalnızca yasal ve kişisel amaçlarla kullanmalısınız
-Girdiğiniz bilgilerin doğruluğundan siz sorumlusunuz
-Uygulamayı kötüye kullanmamayı kabul edersiniz
+By using Finboss ("the app") you agree to these terms.
 
-4. Sorumluluk Sınırları
-4.1 Veri Doğruluğu
-Uygulamaya girdiğiniz tüm bilgilerin doğruluğu sizin sorumluluğunuzdadır
-Hesaplama hatalarından veya yanlış veri girişinden kaynaklanan sorunlardan sorumlu değiliz
+## 1. The service
 
-4.2 Para Birimi Dönüşümleri
-Döviz kurları üçüncü taraf hizmet sağlayıcıdan (Frankfurter API) alınmaktadır
-Kurların anlık güncelliği ve doğruluğu garanti edilemez
-Gösterilen kurlar yalnızca bilgi amaçlıdır, finansal işlemlerinizde referans alınmamalıdır
-İnternet bağlantısı olmadığında son alınan kurlar kullanılır
+Finboss helps you record income, expenses, installments and investments and reminds you of payments. The app is provided free of charge and is supported by ads.
 
-4.3 Bildirimler
-Ödeme hatırlatma bildirimleri cihaz ve sistem ayarlarına bağlıdır
-Sistem güncellemeleri veya cihaz ayarları bildirimleri etkileyebilir
-Alınmayan veya geç alınan bildirimlerden sorumlu değiliz
+## 2. Not financial advice
 
-4.4 İnternet Bağlantısı
-Döviz kuru güncellemeleri ve reklam gösterimi internet gerektirir
-İnternet olmadan uygulama çevrimdışı modda çalışmaya devam eder
-Bağlantı sorunlarından kaynaklanan özellik kısıtlamalarından sorumlu değiliz
+Exchange rates, prices and profit/loss figures are **reference values and estimates**. They may be delayed, incomplete or wrong, and they do not include spreads, fees or taxes. Nothing in the app is investment, tax or legal advice. Make your own decisions and check important figures with your bank or broker.
 
-5. Fikri Mülkiyet Hakları
-Uygulama ve tüm içeriği telif hakkı ile korunmaktadır
-Uygulamayı kopyalayamaz, değiştiremez veya tersine mühendislik yapamazsınız
-FinBoss adı ve logosu sahibine aittir
+## 3. Your data and responsibility
 
-6. Üçüncü Taraf Hizmetler
-Uygulama aşağıdaki üçüncü taraf hizmetleri kullanır:
+- You are responsible for the accuracy of what you enter.
+- Your data is stored only on your device. We cannot recover it if you delete the app, erase your data or lose your device. Keep your own device backups.
+- Reminders depend on your device's notification settings; we cannot guarantee that every reminder is delivered.
 
-Google AdMob: Reklam gösterimi (kendi gizlilik politikası geçerlidir)
-Frankfurter API: Döviz kuru bilgileri
-Notifee: Bildirim yönetimi
+## 4. Acceptable use
 
-Bu hizmetlerin kendi kullanım şartları ve gizlilik politikaları geçerlidir.
+Do not misuse the app, try to break its security, or reverse engineer it except where the law allows.
 
-7. Veri Yedekleme ve Kayıp
-Verileriniz yalnızca cihazınızda saklanır
-Cihaz değişikliği, arıza veya uygulama silinmesi durumunda veriler kaybolur
-Veri kaybından kullanıcı sorumludur, düzenli yedekleme önerilir
+## 5. Ads
 
-8. Garanti Reddi
-Uygulama "OLDUĞU GİBİ" sunulmaktadır. Uygulamanın kesintisiz veya hatasız çalışacağına dair garanti verilmez.
+The app shows ads from third parties. We are not responsible for the content of ads or third-party websites.
 
-9. Hizmet Değişiklikleri
-Uygulamayı geliştirmek için özellikler ekleyebilir veya kaldırabiliriz
-Büyük değişiklikler uygulama güncellemesi ile gelecektir
+## 6. Changes and availability
 
-10. Sorumluluk Reddi
-Uygulamanın kullanımından doğabilecek doğrudan veya dolaylı zararlardan sorumlu tutulamayız.
+We may change, suspend or end features at any time. We may update these terms; the date above shows the latest version. Continuing to use the app means you accept the updated terms.
 
-11. Uygulanacak Hukuk
-Bu sözleşme Türkiye Cumhuriyeti kanunlarına tabidir.
+## 7. Limitation of liability
 
-12. Sözleşme Değişiklikleri
-Bu sözleşmeyi güncelleme hakkını saklı tutarız. Güncel sözleşme her zaman uygulama içinden erişilebilir olacaktır.
+The app is provided "as is", without warranties. To the extent permitted by law, we are not liable for any loss arising from the use of the app, including financial decisions based on its figures.
 
-13. İletişim
-Sorularınız için: kenan.kpln@hotmail.com
+## 8. App stores
+
+If you downloaded the app from the App Store, Apple's Standard License Agreement (EULA) also applies. If you downloaded it from Google Play, Google Play's terms also apply.
+
+## 9. Governing law
+
+These terms are governed by the laws of the Republic of Türkiye, without prejudice to mandatory consumer protection laws of your country of residence.
+
+## 10. Contact
+
+kenan.kpln@hotmail.com
+
+---
+
+# Finboss Kullanıcı Sözleşmesi
+
+**Son güncelleme: 17 Aralık 2026**
+
+Finboss'u ("Uygulama") kullanarak bu koşulları kabul etmiş olursun.
+
+## 1. Hizmet
+
+Finboss gelir, gider, taksit ve yatırımlarını kaydetmene ve ödemelerini hatırlamana yardımcı olur. Uygulama ücretsizdir ve reklamlarla desteklenir.
+
+## 2. Yatırım tavsiyesi değildir
+
+Döviz kurları, fiyatlar ve kâr/zarar rakamları **referans değer ve tahmindir**. Gecikmeli, eksik ya da hatalı olabilir; alış-satış farkı, komisyon ve vergileri içermez. Uygulamadaki hiçbir bilgi yatırım, vergi ya da hukuk tavsiyesi değildir. Kararlarını kendin ver ve önemli rakamları bankan ya da aracı kurumunla kontrol et.
+
+## 3. Verilerin ve sorumluluğun
+
+- Girdiğin bilgilerin doğruluğundan sen sorumlusun.
+- Verilerin yalnızca cihazında saklanır. Uygulamayı silersen, verilerini temizlersen ya da cihazını kaybedersen verileri geri getiremeyiz. Cihaz yedeklerini kendin al.
+- Hatırlatmalar cihazının bildirim ayarlarına bağlıdır; her hatırlatmanın ulaşacağını garanti edemeyiz.
+
+## 4. Kullanım kuralları
+
+Uygulamayı kötüye kullanma, güvenliğini aşmaya çalışma ve yasaların izin verdiği durumlar dışında tersine mühendislik yapma.
+
+## 5. Reklamlar
+
+Uygulamada üçüncü tarafların reklamları gösterilir. Reklamların ve üçüncü taraf sitelerin içeriğinden sorumlu değiliz.
+
+## 6. Değişiklikler ve erişim
+
+Özellikleri istediğimiz zaman değiştirebilir, durdurabilir ya da sonlandırabiliriz. Bu koşulları güncelleyebiliriz; en üstteki tarih en son sürümü gösterir. Uygulamayı kullanmaya devam etmen güncel koşulları kabul ettiğin anlamına gelir.
+
+## 7. Sorumluluğun sınırlandırılması
+
+Uygulama "olduğu gibi", hiçbir garanti verilmeden sunulur. Yasaların izin verdiği ölçüde, uygulamanın kullanımından doğan zararlardan (rakamlara dayanarak verilen finansal kararlar dahil) sorumlu değiliz.
+
+## 8. Uygulama mağazaları
+
+Uygulamayı App Store'dan indirdiysen Apple'ın Standart Lisans Sözleşmesi (EULA), Google Play'den indirdiysen Google Play koşulları da geçerlidir.
+
+## 9. Uygulanacak hukuk
+
+Bu sözleşme, bulunduğun ülkenin zorunlu tüketici koruma kuralları saklı kalmak kaydıyla Türkiye Cumhuriyeti kanunlarına tabidir.
+
+## 10. İletişim
+
+kenan.kpln@hotmail.com
